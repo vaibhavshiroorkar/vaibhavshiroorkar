@@ -61,7 +61,7 @@ Right now, I'm focused on deepening my understanding of machine learning and bui
 
 <table width="100%" cellpadding="10">
   <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 <h3>
   Tickmark
@@ -76,7 +76,7 @@ Upload a company's annual report and get its key figures, like revenue, profit a
 
 </td>
 
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 <h3>
   PaySentry
@@ -92,7 +92,7 @@ Every card payment is recorded in a double-entry ledger. Retries are idempotent,
 </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 <h3>
   Deepfake Generalization
@@ -107,7 +107,7 @@ A face model that scores 0.999 ROC AUC on its own test set drops to 0.67 on Cele
 
 </td>
 
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 <h3>
   Disease Prediction
@@ -134,7 +134,7 @@ One FastAPI service serves a symptom checker over 41 conditions, risk models for
 
 <table width="100%" cellpadding="10">
   <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
 <h3>
   NoteMax
