@@ -43,4 +43,4 @@ If a payment times out, can you safely try again? If an AI quotes a number, can 
 | Project | Description | Demo |
 | --- | --- | --- |
 | [Scribblemax](https://github.com/vaibhavshiroorkar/scribblemax) | Invite a friend, pick a word, and see how few strokes they need to guess it. | [Create a room](https://scribblemax.vaibhavjtgz.workers.dev/) |
-| [FootMax](https://github.com/vaibhavshiroorkar/footmax) | You can play as a footballer or a manager. | [Play a season](https://footmax.vercel.app/) |
+| [Footmax](https://github.com/vaibhavshiroorkar/footmax) | You can play as a footballer or a manager. | [Play a season](https://footmax.vercel.app/) |
